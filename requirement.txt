@@ -1,0 +1,5 @@
+langchain_google_genai
+langchain
+langchain-core
+python-dotenv
+psycopg2
